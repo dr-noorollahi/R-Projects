@@ -1,0 +1,1 @@
+An R script that extracts and saves gene symbols based on specific filtering criteria (logFC and adjusted p-values). Useful for bioinformatics workflows and gene expression analysis.
